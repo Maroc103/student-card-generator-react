@@ -1,4 +1,49 @@
+
+
+
+
+
+
+
 .App {
+ text-align: center;
+}
+
+table {
+ width: 100%;
+ border-collapse: collapse;
+}
+
+th,
+td {
+ padding: 10px;
+ border: 1px solid #ccc;
+}
+
+button {
+ margin: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +80,7 @@
   to {
     transform: rotate(360deg);
   }
+} */
+.container {
+  text-align: center;
 }

@@ -1,0 +1,54 @@
+{
+  "salaries": [
+    {
+      "id": "s1",
+      "nomsal": "nawali",
+      "prenomsal": "hassan",
+      "fonction": "Gestionnaire",
+      "service": {
+        "codeser": "1",
+        "nomser": "info"
+      }
+    },
+    {
+      "id": "s2",
+      "nomsal": "laila",
+      "prenomsal": "hamdeun",
+      "fonction": "Gestionnaire",
+      "service": {
+        "codeser": "2",
+        "nomser": "logistique"
+      }
+    },
+    {
+      "id": "s3",
+      "nomsal": "anas",
+      "prenomsal": "anas",
+      "fonction": "Gestionnaire",
+      "service": {
+        "codeser": "6",
+        "nomser": "Gestionnaire"
+      }
+    },
+    {
+      "id": "s3",
+      "nomsal": "anas",
+      "prenomsal": "anas",
+      "fonction": "Gestionnaire",
+      "service": {
+        "codeser": "6",
+        "nomser": "Gestionnaire"
+      }
+    },
+    {
+      "id": "s3",
+      "nomsal": "anas",
+      "prenomsal": "anas",
+      "fonction": "Gestionnaire",
+      "service": {
+        "codeser": "6",
+        "nomser": "Gestionnaire"
+      }
+    }
+  ]
+}
